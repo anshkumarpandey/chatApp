@@ -1,0 +1,19 @@
+What ./chat.sh does
+Host (server):
+
+./chat.sh
+Compiles the app
+Opens firewall port 5000 (ufw or firewalld)
+Sets up router port forward via UPnP (if miniupnpc is installed)
+Starts the server
+When the server stops (close window, Stop button, or Ctrl+C):
+
+Removes the UPnP port forward
+Removes the firewall rule it added
+Client (friends):
+
+./chat.sh client YOUR_PUBLIC_IP
+Server + client on same PC:
+
+./chat.sh both
+

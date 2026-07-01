@@ -1,0 +1,5 @@
+Database: chat_app
+Host: localhost
+Port: 3306
+Username: chatuser (after you create it)
+Password: Anshpandey@1
